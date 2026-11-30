@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../Downloads/img"
+		}
+	],
+	"settings": {
+		"liveServer.settings.port": 5500,
+		"liveServer.settings.NoBrowser": true,
+		"liveServer.settings.host": "127.0.0.1",
+		"liveServer.settings.root": "/",
+		"liveServer.settings.multiRootWorkspaceName": "web"
+	}
+}
